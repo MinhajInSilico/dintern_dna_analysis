@@ -18,7 +18,9 @@ python dna_analysis.py
 **Input**
 '''
 Enter a DNA sequence when prompted
-## Example Input Enter a DNA sequence: ATGCGC
+## Example 
+'''
+Input Enter a DNA sequence: ATGCGC
 '''
 **Output**
 '''
