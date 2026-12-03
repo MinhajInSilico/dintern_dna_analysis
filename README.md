@@ -1,26 +1,31 @@
 # DNA Sequence Analysis
 
-Project for the **DInterns Bioinformatics** project-based internship ().
+A simple Python script that analyses a DNA sequence entered by the user
 
-## What it does
-Task 01
+## Features
+-Cleans the input sequence
+-Validates that the sequence contains only valid DNA bases (A,T, G, C)
+-Reports the sequence length
+-Counts eah nucleotide (A,T,G,C)
+-Calculates GC content (%)
+
+## Requirements
+-Python 3.7+
 
 ## How to run
-1. Install Python 3 (https://www.python.org/downloads/). No extra libraries are needed.
-2. Download this repository (green **Code** button -> **Download ZIP**) and unzip it.
-3. Open a terminal / command prompt in the folder and run:
-```
-python dna_analysis.py
-```
-4. The program first runs built-in sample sequences, then lets you type your own (press Enter to skip).
+Run the code in terminal
+Enter a DNA sequence when prompted
+##Example
+**Input**
+Enter a DNA sequence: ATGCGC
+**Output**
+Valid DNA sequence.
+Length: 6
+Nucleotide counts: {'A':1, 'T':1,'G':20}
+GC content: 66.67%
 
-## Files
-- `dna_analysis.py` - the program
-- `sample_output.txt` - output from running the program
-- `screenshots/` - screenshots of the program running
-
-## Data sources
-All sequences are short, made-up example sequences written for practice. No external data was used.
+## How GC content is calculated
+GC content = (G+C)/total length x 100
 
 ## Author
 Minhaj Kauser

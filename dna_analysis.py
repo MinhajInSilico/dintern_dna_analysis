@@ -19,36 +19,27 @@ def gc_content(seq):
      counts = count_nucleotides(seq)
      return (counts['G'] + counts['C']) / len(seq) * 100 if len(seq) > 0 else 0
 
-if __name__ == "__main__":
-    dna_sequence = input("Enter a DNA sequence: ")
-    cleaned_sequence = clean_sequence(dna_sequence)
-    
-    if is_valid_dna(cleaned_sequence):
+def analyze(label, seq):
+    cleaned = clean_sequence(seq)
+    print('='*40)
+    print(f"{label}-{cleaned}")
+    if is_valid_dna(cleaned):
         print("Valid DNA sequence.")
-        counts = count_nucleotides(cleaned_sequence)
-        print("Length:", len(cleaned_sequence))
-        print(f"Nucleotide counts: {counts}")
-        gc_percentage = gc_content(cleaned_sequence)
-        print(f"GC content: {gc_percentage:.2f}%")
+        print("Length:", len(cleaned))
+        print("Nucleotide counts:", count_nucleotides(cleaned))
+        print("GC content: {:.2f}%".format(gc_content(cleaned)))
     else:
-        print("Invalid DNA sequence. Please enter a sequence containing only A, T, C, and G.")
-
-def analyze(name, raw_seq):
-    seq = clean_sequence(raw_seq)
-    print("="*40)
-    print(name, "-", seq)
-    if not is_valid_dna(seq):
-        print("Invalid DNA sequence. Please enter a sequence containing only A, T, C, and G.")
-        return
-    print("Length:", len(seq))
-    print("Nucleotide counts:", count_nucleotides(seq))
-    print("GC content: {:.2f}%".format(gc_content(seq)))
+        print("Invalid DNA sequence. Please ensure it contains only A, T, C, and G.")
 
 if __name__ == "__main__":
-    analyze("Sample 1", "ATCGATCGATCG")    
-    analyze("Sample 2", "ATCGXYZ")  # Invalid sequence
-    analyze("Sample 3", "GCGCGCGC")  # Valid sequence
+    samples ={
+        "Sample1": "ATCGATCGATCG",
+        "Sample2": "GCGCGCGCGC",
+        "Sample3": "ATCGATCGATCG"
+    }
+    for label, seq in samples.items():
+        analyze(label, seq)
 
-    user_name = input("Enter your name: ")
-    sample_seq = input("Enter a DNA sequence: ")
-    analyze(user_name, sample_seq)
+    name = input("Enter your name: ")
+    user_seq = input("Enter a DNA sequence: ")
+    analyze(name, user_seq)
