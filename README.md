@@ -18,7 +18,8 @@ Run this command in terminal and then enter a DNA sequence when prompted:
 
 **Input**
 
-     Enter a DNA sequence: ATGCGC
+    Enter a DNA sequence: ATGCGC
+
 **Output**
     Valid DNA sequence.
     Length: 6
