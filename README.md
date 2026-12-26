@@ -14,20 +14,6 @@ A simple Python script that analyses a DNA sequence entered by the user
 Run this command in terminal and then enter a DNA sequence when prompted:
   python dna_analysis.py
 
-## Example
-
-**Input**
-
-    Enter a DNA sequence: ACGCTCGCTGCTAGAGCTCG
-
-**Output**
-```
-    Valid DNA sequence.
-    Length: 20
-    Nucleotide counts: {'A':3, 'T':4,'C':7, 'G': 6} 
-    GC content: 65.00%
-```    
-
 ## How GC content is calculated
 GC content = (G+C)/total length x 100
 
