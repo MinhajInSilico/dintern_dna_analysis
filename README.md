@@ -18,13 +18,15 @@ Run this command in terminal and then enter a DNA sequence when prompted:
 
 **Input**
 
-    Enter a DNA sequence: ATGCGC
+    Enter a DNA sequence: ACGCTCGCTGCTAGAGCTCG
 
 **Output**
     Valid DNA sequence.
-    Length: 6
-    Nucleotide counts: {'A':1, 'T':1,'G':2, 'C': 2} 
-    GC content: 66.67%
+    Length: 20
+    Nucleotide counts: {'A':3, 'T':4,'C':7, 'G': 6} 
+    GC content: 65.00%
+    Reverse complement:CGAGCTCTAGCAGCGAGCGT
+    Transcription:ACGCUCGCUGCUAGAGCUCG
 
 ## How GC content is calculated
 GC content = (G+C)/total length x 100
