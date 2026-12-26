@@ -26,8 +26,6 @@ Run this command in terminal and then enter a DNA sequence when prompted:
     Length: 20
     Nucleotide counts: {'A':3, 'T':4,'C':7, 'G': 6} 
     GC content: 65.00%
-    Reverse complement:CGAGCTCTAGCAGCGAGCGT
-    Transcription:ACGCUCGCUGCUAGAGCUCG
 ```    
 
 ## How GC content is calculated
