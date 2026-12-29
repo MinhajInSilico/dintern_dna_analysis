@@ -5,7 +5,7 @@ A simple Python script that analyses a DNA sequence entered by the user
 - Cleans the input sequence
 - Validates that the sequence contains only valid DNA bases (A,T, G, C)
 - Reports the sequence length
-- Counts eah nucleotide (A,T,G,C) -Calculates GC content (%)
+- Counts each nucleotide (A,T,G,C) -Calculates GC content (%)
 
 ## Requirements
 - Python 3.7+
